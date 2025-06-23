@@ -4,8 +4,7 @@
 * FR-UM-001: The system shall allow new users to register.
 * FR-UM-002: The system shall require email verification during registration.
 * FR-UM-003: The system shall support user login via email.
-* FR-UM-004: The system should support user login via Google (social media login).
-* FR-UM-005: The system shall restrict registration to university email addresses for initial launch.
+* FR-UM-004: The system should support direct login with Google account via email.
 * FR-UM-006: The system shall support password reset functionality.
 * FR-UM-007: The system shall support three distinct user types: Admin, Instructor, and Student.
 * FR-UM-008: The system shall implement role-based access control.
@@ -15,18 +14,18 @@
 * FR-UM-012: Students shall be able to browse and enroll in courses.
 
 ## 2. Course & Content Management
-* FR-CM-001: The system shall allow Instructors to upload and organize course content (videos, PDFs/Docs, quizzes, assignments).
+* FR-CM-001: The system shall allow Instructors to upload and organize all sorts of course contents (e.g., Videos, PDFs/Docs, Quizzes, Assignments, Interactive content, code snippets, external links) for various audiences, including topics like Public Speaking, English Language Courses, and Graphic Designing.
 * FR-CM-002: The system shall support a "draft" state for courses created by instructors.
-* FR-CM-003: The system shall allow Admins to review and publish courses created by instructors.
+* FR-CM-003: The system shall allow Admins to review the contents from the system and publish courses created by instructors.
 * FR-CM-004: The system shall allow Admins to create and manage courses directly.
 * FR-CM-005: The system shall support the display of course previews/demos.
 * FR-CM-006: The system shall allow students to access course content (videos, PDFs/Docs, quizzes, assignments).
-* FR-CM-007: The system shall enable students to download PDF/Doc course materials.
+* FR-CM-007: The system shall enable students to download course materials based on a feature setting that determines if specific content is downloadable or not.
 * FR-CM-008: The system shall stream video content.
 * FR-CM-009: The system should prevent unauthorized downloading of video content.
 
 ## 3. Assessments & Certification
-* FR-AC-001: The system shall support Multiple Choice Questions (MCQs) for quizzes/tests.
+* FR-AC-001: The system shall support various assessment types, including Multiple Choice Questions (MCQs), Assignments, and Projects, with the type of assessment depending on the type of course.
 * FR-AC-002: The system shall support assignments where students submit files.
 * FR-AC-003: The system shall auto-grade MCQs.
 * FR-AC-004: The system shall allow Instructors to manually grade assignments.
@@ -60,3 +59,8 @@
 ## 3. Reliability
 * NFR-REL-001: Availability: The system shall be available 99% of the time, excluding scheduled maintenance.
 * NFR-REL-002: Data Backup & Recovery: The system shall have robust data backup and recovery mechanisms.
+
+## 4. Maintainability & Extensibility
+* NFR-MNT-001: Maintainable Codebase: The system shall be built with a maintainable and well-documented codebase.
+* NFR-MNT-002: Integrability: The system shall be designed to allow for future integration with third-party tools.
+* NFR-MNT-003: Mobile Migration Capability: The system shall be designed for easy migration to mobile apps (Android and iOS) later, following a browser-based first approach.
